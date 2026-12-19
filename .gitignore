@@ -1,0 +1,18 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor and IDE settings
+.vscode/
+.idea/
+.history/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Generated dependencies and build output
+node_modules/
+dist/
+coverage/

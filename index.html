@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#080d19" />
+    <meta
+      name="description"
+      content="Sumit Kumar - Full Stack MERN Developer building modern web applications and AI-powered solutions."
+    />
+    <title>Sumit Kumar | Full Stack MERN Developer</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <script src="./js/script.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <article class="profile-card" aria-labelledby="profile-name">
+        <div class="card-top">
+          <button
+            class="icon-button"
+            id="theme-toggle"
+            type="button"
+            aria-label="Color theme"
+            aria-pressed="true"
+            title="Switch to light theme"
+          >
+            <svg
+              id="theme-icon"
+              viewBox="0 0 24 24"
+              width="19"
+              height="19"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="4" />
+              <path
+                d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"
+              />
+            </svg>
+          </button>
+        </div>
+        <header>
+          <div class="avatar" role="img" aria-label="Sumit Kumar initials SK">
+            SK
+          </div>
+          <h1 id="profile-name">Sumit Kumar</h1>
+          <p class="role">Full Stack MERN Developer</p>
+        </header>
+        <p class="intro">
+          Passionate full-stack developer building modern web applications and
+          AI-powered solutions.
+        </p>
+        <section aria-label="Technical skills">
+          <ul class="skills">
+            <li>React.js</li>
+            <li>Node.js</li>
+            <li>MongoDB</li>
+          </ul>
+        </section>
+        <footer class="contact">
+          <h2>Get in touch</h2>
+          <div class="email-row">
+            <a
+              class="email-link"
+              id="contact-email"
+              href="mailto:skumar21082001@gmail.com"
+              >skumar21082001@gmail.com</a
+            >
+            <button
+              class="copy-button"
+              id="copy-email"
+              type="button"
+              aria-label="Copy email address"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                width="15"
+                height="15"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <rect x="8" y="8" width="12" height="12" rx="2" />
+                <path
+                  d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"
+                />
+              </svg>
+              <span>Copy Email</span>
+            </button>
+          </div>
+        </footer>
+      </article>
+    </main>
+    <div
+      class="copy-toast"
+      id="copy-toast"
+      role="status"
+      aria-live="polite"
+      aria-atomic="true"
+    ></div>
+  </body>
+</html>
