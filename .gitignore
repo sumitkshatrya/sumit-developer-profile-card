@@ -16,3 +16,6 @@ Desktop.ini
 node_modules/
 dist/
 coverage/
+
+# Netlify local state
+.netlify/
