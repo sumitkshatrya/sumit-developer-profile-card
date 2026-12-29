@@ -1,0 +1,26 @@
+name: Static site quality
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7.2.0
+        with:
+          node-version: '22'
+      - name: Check entry files
+        run: test -s index.html && test -s js/script.js
+      - name: Validate JavaScript syntax
+        run: node --check js/script.js
